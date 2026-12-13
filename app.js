@@ -10,6 +10,7 @@ const projectSearch = document.querySelector(".project-search");
 const projectCategory = document.querySelector(".project-category");
 const launcherThemeButton = document.querySelector(".launcher-theme");
 const projectLinks = document.querySelectorAll(".project-link");
+const noProjectsMessage = document.querySelector(".no-projects");
 
 let progress = 0;
 
@@ -68,13 +69,16 @@ backButton.addEventListener("click", closeProjects);
 
 function filterProjects() {
   const query = projectSearch.value.trim().toLowerCase();
+  let visibleCount = 0;
   projectLinks.forEach((link) => {
     const matchesSearch = link.textContent.toLowerCase().includes(query);
     const matchesCategory =
       projectCategory.value === "all" ||
       link.dataset.category === projectCategory.value;
     link.hidden = !matchesSearch || !matchesCategory;
+    if (!link.hidden) visibleCount++;
   });
+  noProjectsMessage.hidden = visibleCount !== 0;
 }
 
 projectSearch.addEventListener("input", filterProjects);

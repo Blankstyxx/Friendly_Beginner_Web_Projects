@@ -299,7 +299,7 @@ h1 {
   font-weight: 600;
 }
 
-/* phone */
+// phone
 @media (max-width: 600px) {
   body {
     padding: 20px 15px;
@@ -328,7 +328,7 @@ h1 {
   }
 }
 
-/* small phone */
+// small phone
 
 @media (max-width: 380px) {
   .password-container {

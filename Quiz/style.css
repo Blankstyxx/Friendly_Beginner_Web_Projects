@@ -89,6 +89,23 @@ h1 {
   box-shadow: var(--shadow);
 }
 
+.quiz-progress {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.question-progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--primary);
+}
+
 .question {
   margin-bottom: 28px;
 
@@ -207,6 +224,19 @@ h1 {
   transform: scale(0.98);
 }
 
+.restart-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 15px 20px;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .score {
   margin-top: 22px;
 
@@ -225,7 +255,7 @@ h1 {
 }
 
 
-/* Phone */
+// Phone
 
 @media (max-width: 600px) {
 
@@ -260,7 +290,7 @@ h1 {
 
 
 
- /* small phone */
+ // small phone
 
 @media (max-width: 380px) {
 

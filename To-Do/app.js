@@ -20,9 +20,7 @@ let currentFilter = "all";
 
 let tasks = loadTasks();
 
-/* ==============================
-LOCAL STORAGE
-================================ */
+// LOCAL STORAGE
 
 function loadTasks() {
   const savedTasks = localStorage.getItem(STORAGE_KEY);
@@ -68,9 +66,7 @@ function saveTasks() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
 }
 
-/* ==============================
-ADD TASK
-================================ */
+// ADD TASK
 
 function addTask(taskText) {
   taskText = taskText.trim();
@@ -98,9 +94,7 @@ function addTask(taskText) {
   todoInput.focus();
 }
 
-/* ==============================
-DELETE TASK
-================================ */
+// DELETE TASK
 
 function deleteTask(id) {
   tasks = tasks.filter((task) => {
@@ -111,9 +105,7 @@ function deleteTask(id) {
   renderTasks();
 }
 
-/* ==============================
-TOGGLE TASK
-================================ */
+// TOGGLE TASK
 
 function toggleTask(id) {
   tasks = tasks.map((task) => {
@@ -131,9 +123,7 @@ function toggleTask(id) {
   renderTasks();
 }
 
-/* ==============================
-CLEAR ALL TASKS
-================================ */
+// CLEAR ALL TASKS
 
 function clearTasks() {
   if (tasks.length === 0) {
@@ -152,9 +142,7 @@ function clearTasks() {
   renderTasks();
 }
 
-/* ==============================
-FILTER TASKS
-================================ */
+// FILTER TASKS
 
 function getFilteredTasks() {
   const query = searchInput.value.trim().toLowerCase();
@@ -170,9 +158,7 @@ function getFilteredTasks() {
   });
 }
 
-/* ==============================
-RENDER TASKS
-================================ */
+// RENDER TASKS
 
 function renderTasks() {
   todoList.innerHTML = "";
@@ -270,9 +256,7 @@ function renderTasks() {
   updateCounters();
 }
 
-/* ==============================
-UPDATE COUNTERS
-================================ */
+// UPDATE COUNTERS
 
 function updateCounters() {
   const completedTasks = tasks.filter((task) => task.completed);
@@ -282,9 +266,7 @@ function updateCounters() {
   completedCount.textContent = completedTasks.length;
 }
 
-/* ==============================
-FILTER BUTTONS
-================================ */
+// FILTER BUTTONS
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -300,9 +282,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-/* ==============================
-FORM SUBMIT
-================================ */
+// FORM SUBMIT
 
 todoForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -310,9 +290,7 @@ todoForm.addEventListener("submit", (event) => {
   addTask(todoInput.value);
 });
 
-/* ==============================
-CLEAR BUTTON
-================================ */
+// CLEAR BUTTON
 
 clearButton.addEventListener("click", () => {
   clearTasks();
@@ -321,8 +299,6 @@ clearButton.addEventListener("click", () => {
 searchInput.addEventListener("input", renderTasks);
 categoryFilter.addEventListener("change", renderTasks);
 
-/* ==============================
-INITIAL RENDER
-================================ */
+// INITIAL RENDER
 
 renderTasks();

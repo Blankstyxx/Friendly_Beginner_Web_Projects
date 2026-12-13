@@ -340,7 +340,7 @@ body.light-theme {
   font-size: 15px;
 }
 
-/* phone */
+// phone
 
 @media (max-width: 600px) {
   body {
@@ -368,7 +368,7 @@ body.light-theme {
   }
 }
 
-/* small phone */
+// small phone
 
 @media (max-width: 380px) {
   body {

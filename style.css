@@ -340,8 +340,21 @@ body {
   color: #c7d88d;
   background: #36402a;
 }
+.thumb-count{
+  color: #101b4e;
+  background: #76b924;
+}
 .project-link[hidden] {
   display: none;
+}
+
+.no-projects {
+  padding: 22px;
+  color: var(--text-muted);
+  text-align: center;
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+  border-radius: 14px;
 }
 body.light-theme {
   --bg: #edf1eb;
@@ -463,7 +476,7 @@ body.light-theme {
   border-radius: 10px;
 }
 
-/* phone */
+// phone
 
 @media (max-width: 600px) {
   .main-content {
@@ -512,7 +525,7 @@ body.light-theme {
   }
 }
 
-/* small phone */
+// small phone
 
 @media (max-width: 380px) {
   .loader-logo {

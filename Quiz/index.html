@@ -11,21 +11,27 @@
       <h1>Quiz</h1>
 
       <div class="quiz-card">
+        <div class="quiz-progress">
+          <span class="question-number">Question 1</span>
+          <progress class="question-progress" max="10" value="1">1 of 10</progress>
+        </div>
+
         <!-- Questions -->
         <p class="question"></p>
 
         <!-- option button -->
         <div class="options">
-          <button class="option">Option 1</button>
-          <button class="option">Option 2</button>
-          <button class="option">Option 3</button>
-          <button class="option">Option 4</button>
+          <button type="button" class="option">Option 1</button>
+          <button type="button" class="option">Option 2</button>
+          <button type="button" class="option">Option 3</button>
+          <button type="button" class="option">Option 4</button>
         </div>
 
         <!-- Message -->
         <p class="message"></p>
 
         <button class="next-btn">Next Question</button>
+        <button class="restart-btn" type="button">Restart Quiz</button>
 
         <p class="score">Score: <span class="score-value">0</span></p>
       </div>

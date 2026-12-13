@@ -186,7 +186,12 @@ buttons.forEach((button) => {
   });
 });
 
-newMatchButton.addEventListener("click", resetMatch);
+newMatchButton.addEventListener("click", () => {
+  history = [];
+  localStorage.removeItem(HISTORY_KEY);
+  renderHistory();
+  resetMatch();
+});
 modeSelect.addEventListener("change", () => {
   difficultySelect.disabled = modeSelect.value === "local";
   opponentLabel.textContent =

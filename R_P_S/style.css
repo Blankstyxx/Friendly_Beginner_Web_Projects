@@ -25,9 +25,7 @@
   --shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
 }
 
-/* =========================
-   BODY
-========================= */
+// BODY
 
 body {
   min-height: 100vh;
@@ -63,9 +61,7 @@ body {
     var(--bg);
 }
 
-/* =========================
-   TITLE
-========================= */
+// TITLE
 
 h1 {
   margin-bottom: 35px;
@@ -84,9 +80,7 @@ h1 {
   -webkit-text-fill-color: transparent;
 }
 
-/* =========================
-   PLAYING BOARD
-========================= */
+// PLAYING BOARD
 
 .playingBoard {
   width: 100%;
@@ -110,7 +104,7 @@ h1 {
   box-shadow: var(--shadow);
 }
 
-/* Welcome message */
+// Welcome message
 
 .playingBoard > p {
   margin-bottom: 28px;
@@ -156,9 +150,7 @@ h1 {
   accent-color: var(--primary);
 }
 
-/* =========================
-   CHOICES
-========================= */
+// CHOICES
 
 .choices {
   display: grid;
@@ -210,9 +202,7 @@ h1 {
   color: #60a5fa;
 }
 
-/* =========================
-   OPTIONS / BUTTONS
-========================= */
+// OPTIONS / BUTTONS
 
 .options {
   display: grid;
@@ -245,7 +235,7 @@ button {
     filter 0.2s ease;
 }
 
-/* Rock */
+// Rock
 
 .options button:nth-child(1) {
   background: linear-gradient(135deg, #ef4444, #b91c1c);
@@ -253,7 +243,7 @@ button {
   box-shadow: 0 8px 25px rgba(239, 68, 68, 0.18);
 }
 
-/* Paper */
+// Paper
 
 .options button:nth-child(2) {
   background: linear-gradient(135deg, #3b82f6, #1d4ed8);
@@ -261,7 +251,7 @@ button {
   box-shadow: 0 8px 25px rgba(59, 130, 246, 0.18);
 }
 
-/* Scissors */
+// Scissors
 
 .options button:nth-child(3) {
   background: linear-gradient(135deg, #22c55e, #15803d);
@@ -269,7 +259,7 @@ button {
   box-shadow: 0 8px 25px rgba(34, 197, 94, 0.18);
 }
 
-/* Button hover */
+// Button hover
 
 button:hover {
   transform: translateY(-4px);
@@ -279,15 +269,13 @@ button:hover {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
 
-/* Button click */
+// Button click
 
 button:active {
   transform: translateY(-1px) scale(0.98);
 }
 
-/* =========================
-   SCORES
-========================= */
+// SCORES
 
 .scores {
   width: 100%;
@@ -340,9 +328,7 @@ button:active {
   }
 }
 
-/* =========================
-   TABLE
-========================= */
+// TABLE
 
 table {
   width: 100%;
@@ -401,21 +387,19 @@ tr:hover td {
   background: var(--surface-3);
 }
 
-/* Player score */
+// Player score
 
 .playerScore {
   color: #a78bfa;
 }
 
-/* Computer score */
+// Computer score
 
 .pcScore {
   color: #60a5fa;
 }
 
-/* =========================
-   MESSAGE
-========================= */
+// MESSAGE
 
 .msg {
   margin-top: 20px;
@@ -438,9 +422,7 @@ tr:hover td {
     background 0.2s ease;
 }
 
-/* =========================
-   TABLET / MOBILE
-========================= */
+// TABLET / MOBILE
 
 @media (max-width: 600px) {
   body {
@@ -491,9 +473,7 @@ tr:hover td {
   }
 }
 
-/* =========================
-   SMALL PHONES
-========================= */
+// SMALL PHONES
 
 @media (max-width: 380px) {
   body {

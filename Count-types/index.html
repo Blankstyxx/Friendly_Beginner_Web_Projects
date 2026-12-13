@@ -1,0 +1,38 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Count Types</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div class="intro">
+      <h1><span>W</span>elcome</h1>
+      <p>
+        This app aims to count the number of letters, numbers,
+        and symbols present in your text.
+      </p>
+    </div>
+
+    <!-- Input -->
+    <div class="inputBox">
+      <label for="infoType">Insert your text here</label>
+      <textarea name="infoType" id="infoType"></textarea>
+      <button type="button" id="countBtn">Count</button>
+    </div>
+
+    <!-- Output -->
+    <div class="outputBox">
+      <p id="intOutput">Numbers: 0</p>
+      <p id="strOutput">Letters: 0</p>
+      <p id="spaceOutput">Spaces: 0</p>
+      <p id="symboleOutput">Symbols: 0</p>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

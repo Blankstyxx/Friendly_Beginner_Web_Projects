@@ -1,6 +1,4 @@
-/* ==============================
-RESET
-================================ */
+// RESET
 
 * {
   margin: 0;
@@ -8,9 +6,7 @@ RESET
   box-sizing: border-box;
 }
 
-/* ==============================
-VARIABLES
-================================ */
+// VARIABLES
 
 :root {
   --bg: #080b12;
@@ -33,9 +29,7 @@ VARIABLES
   --shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
 }
 
-/* ==============================
-BODY
-================================ */
+// BODY
 
 body {
   min-height: 100vh;
@@ -71,9 +65,7 @@ body {
     var(--bg);
 }
 
-/* ==============================
-MAIN CONTAINER
-================================ */
+// MAIN CONTAINER
 
 .todo-container {
   width: 100%;
@@ -95,9 +87,7 @@ MAIN CONTAINER
   box-shadow: var(--shadow);
 }
 
-/* ==============================
-HEADER
-================================ */
+// HEADER
 
 .todo-header {
   text-align: center;
@@ -127,9 +117,7 @@ h1 {
   font-size: 14px;
 }
 
-/* ==============================
-FORM
-================================ */
+// FORM
 
 .todo-form {
   display: flex;
@@ -202,9 +190,7 @@ FORM
   color: var(--text-muted);
 }
 
-/* ==============================
-ADD BUTTON
-================================ */
+// ADD BUTTON
 
 .add-btn {
   padding: 15px 22px;
@@ -239,9 +225,7 @@ ADD BUTTON
   transform: scale(0.97);
 }
 
-/* ==============================
-FILTERS
-================================ */
+// FILTERS
 
 .todo-filters {
   display: flex;
@@ -291,9 +275,7 @@ FILTERS
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
 }
 
-/* ==============================
-TASK LIST
-================================ */
+// TASK LIST
 
 .todo-list {
   display: flex;
@@ -305,9 +287,7 @@ TASK LIST
   list-style: none;
 }
 
-/* ==============================
-TASK ITEM
-================================ */
+// TASK ITEM
 
 .todo-item {
   display: flex;
@@ -359,9 +339,7 @@ TASK ITEM
   transform: translateY(-2px);
 }
 
-/* ==============================
-CHECKBOX
-================================ */
+// CHECKBOX
 
 .todo-checkbox {
   width: 20px;
@@ -374,9 +352,7 @@ CHECKBOX
   cursor: pointer;
 }
 
-/* ==============================
-TASK TEXT
-================================ */
+// TASK TEXT
 
 .todo-text {
   flex: 1;
@@ -396,9 +372,7 @@ TASK TEXT
   text-decoration: line-through;
 }
 
-/* ==============================
-DELETE BUTTON
-================================ */
+// DELETE BUTTON
 
 .delete-btn {
   flex-shrink: 0;
@@ -432,9 +406,7 @@ DELETE BUTTON
   transform: scale(1.05);
 }
 
-/* ==============================
-EMPTY MESSAGE
-================================ */
+// EMPTY MESSAGE
 
 .empty-message {
   padding: 30px 15px;
@@ -446,9 +418,7 @@ EMPTY MESSAGE
   font-size: 15px;
 }
 
-/* ==============================
-FOOTER
-================================ */
+// FOOTER
 
 .todo-footer {
   display: flex;
@@ -484,9 +454,7 @@ FOOTER
   }
 }
 
-/* ==============================
-CLEAR BUTTON
-================================ */
+// CLEAR BUTTON
 
 .clear-btn {
   padding: 8px 12px;
@@ -518,9 +486,7 @@ CLEAR BUTTON
   border-color: rgba(139, 92, 246, 0.35);
 }
 
-/* ==============================
-PHONE
-================================ */
+// PHONE
 
 @media (max-width: 600px) {
   body {
@@ -554,9 +520,7 @@ PHONE
   }
 }
 
-/* ==============================
-SMALL PHONE
-================================ */
+// SMALL PHONE
 
 @media (max-width: 380px) {
   body {

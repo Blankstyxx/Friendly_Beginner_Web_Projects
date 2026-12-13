@@ -253,7 +253,7 @@ body.light-theme .current-operand {
   color: var(--text);
 }
 
-/* phone */
+// phone
 
 @media (max-width: 420px) {
   body {
@@ -289,7 +289,7 @@ body.light-theme .current-operand {
   }
 }
 
-/* Small phone */
+// Small phone
 
 @media (max-width: 350px) {
   .calculator {
