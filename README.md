@@ -146,8 +146,4 @@ Every project in this collection is a small step toward becoming a better develo
 
 If you find this repository useful, consider supporting the project!
 
-<<<<<<< HEAD
-<p align="center"> Made with ❤️ and JavaScript by <strong>BlankStyxx(Styxx)</strong> </p>
-=======
-<p align="center"> Made with JavaScript by <strong>BlankStyxx</strong> </p>
->>>>>>> c79fce6 (v0.1.1)
+
